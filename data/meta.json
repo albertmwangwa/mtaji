@@ -2,47 +2,41 @@
   "sources": {
     "utt": {
       "ok": true,
-      "at": "2026-12-03T07:14:26Z",
-      "rows": 16022,
-      "asof": "2026-12-01"
+      "at": "2026-12-03T16:07:52Z",
+      "rows": 16028,
+      "asof": "2026-12-02"
     },
     "navview": {
       "ok": true,
-      "at": "2026-12-03T07:14:27Z",
+      "at": "2026-12-03T16:07:52Z",
       "funds": 28,
       "asof": "2026-12-30"
     },
     "dse": {
       "ok": true,
-      "at": "2026-12-03T07:16:36Z",
+      "at": "2026-12-03T16:09:48Z",
       "companies": 28,
       "of": 28,
-      "asof": "2026-12-02"
+      "asof": "2026-12-03"
     },
     "treasury": {
       "ok": true,
-      "at": "2026-12-03T07:18:14Z",
+      "at": "2026-12-03T16:11:16Z",
       "asof": "2026-12-02",
       "bill_auctions": 26,
       "bond_auctions": 36
     },
     "fx": {
       "ok": true,
-      "at": "2026-12-03T07:18:16Z",
+      "at": "2026-12-03T16:11:18Z",
       "asof": "2026-12-03",
       "currencies": 43
     }
   },
   "warnings": [
-    "DSE KA: ignored a bad print of 10 on 2025-07-04 (it reversed within a few sessions)",
-    "DSE KA: ignored a bad print of 180 on 2026-07-24 (it reversed within a few sessions)",
-    "DSE USL: ignored a bad print of 10 on 2019-08-06 (it reversed within a few sessions)",
-    "DSE USL: ignored a bad print of 10 on 2019-11-13 (it reversed within a few sessions)",
-    "DSE USL: ignored a bad print of 10 on 2019-11-14 (it reversed within a few sessions)",
-    "DSE USL: ignored a bad print of 10 on 2020-07-15 (it reversed within a few sessions)",
-    "DSE USL: close moved from 5 to 25 on 2026-02-02; a split or data error? Add it to config/dse.json if it is a split.",
+    "DSE model failed: max() iterable argument is empty",
     "classic calculator: could not update period note",
     "classic calculator: could not update data note DSE"
   ],
-  "updated": "2026-12-03T07:18:16Z"
+  "updated": "2026-12-03T16:11:19Z"
 }
