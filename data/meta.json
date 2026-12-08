@@ -2,26 +2,26 @@
   "sources": {
     "utt": {
       "ok": true,
-      "at": "2026-12-05T15:36:06Z",
-      "rows": 16034,
-      "asof": "2026-12-03"
+      "at": "2026-12-08T03:14:03Z",
+      "rows": 16040,
+      "asof": "2026-12-04"
     },
     "navview": {
       "ok": true,
-      "at": "2026-12-05T15:36:07Z",
+      "at": "2026-12-08T03:14:04Z",
       "funds": 28,
       "asof": "2026-12-30"
     },
     "dse": {
       "ok": true,
-      "at": "2026-12-05T15:37:54Z",
+      "at": "2026-12-08T03:16:09Z",
       "companies": 28,
       "of": 28,
-      "asof": "2026-12-04"
+      "asof": "2026-12-07"
     },
     "treasury": {
       "ok": false,
-      "at": "2026-12-05T15:38:39Z",
+      "at": "2026-12-08T03:16:54Z",
       "error": "Traceback (most recent call last):\n  File \"/home/runner/work/mtaji/mtaji/pipeline/__main__.py\", line 157, in main\n    fn(meta)\nRuntimeError: BoT returned 0 bill and 0 bond auctions\n"
     },
     "fx": {
@@ -36,5 +36,5 @@
     "classic calculator: could not update period note",
     "classic calculator: could not update data note DSE"
   ],
-  "updated": "2026-12-05T15:38:39Z"
+  "updated": "2026-12-08T03:16:54Z"
 }
