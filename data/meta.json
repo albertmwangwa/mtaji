@@ -2,34 +2,34 @@
   "sources": {
     "utt": {
       "ok": true,
-      "at": "2026-12-11T06:50:34Z",
-      "rows": 16052,
-      "asof": "2026-12-08"
+      "at": "2026-12-11T23:26:54Z",
+      "rows": 16058,
+      "asof": "2026-12-10"
     },
     "navview": {
       "ok": true,
-      "at": "2026-12-11T06:50:35Z",
+      "at": "2026-12-11T23:26:55Z",
       "funds": 28,
       "asof": "2026-12-30"
     },
     "dse": {
       "ok": true,
-      "at": "2026-12-11T06:52:18Z",
+      "at": "2026-12-11T23:28:55Z",
       "companies": 28,
       "of": 28,
-      "asof": "2026-12-10"
+      "asof": "2026-12-11"
     },
     "treasury": {
       "ok": true,
-      "at": "2026-12-11T06:53:45Z",
+      "at": "2026-12-11T23:30:29Z",
       "asof": "2026-12-10",
       "bill_auctions": 26,
       "bond_auctions": 36
     },
     "fx": {
       "ok": true,
-      "at": "2026-12-11T06:53:47Z",
-      "asof": "2026-12-11",
+      "at": "2026-12-11T23:30:32Z",
+      "asof": "2026-12-12",
       "currencies": 43
     }
   },
@@ -38,5 +38,5 @@
     "classic calculator: could not update period note",
     "classic calculator: could not update data note DSE"
   ],
-  "updated": "2026-12-11T06:53:47Z"
+  "updated": "2026-12-11T23:30:32Z"
 }
