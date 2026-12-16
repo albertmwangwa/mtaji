@@ -2,41 +2,39 @@
   "sources": {
     "utt": {
       "ok": true,
-      "at": "2026-12-15T11:01:08Z",
-      "rows": 16064,
-      "asof": "2026-12-11"
+      "at": "2026-12-16T02:18:46Z",
+      "rows": 16070,
+      "asof": "2026-12-14"
     },
     "navview": {
       "ok": true,
-      "at": "2026-12-15T11:01:09Z",
+      "at": "2026-12-16T02:18:47Z",
       "funds": 28,
       "asof": "2026-12-14"
     },
     "dse": {
-      "ok": true,
-      "at": "2026-12-15T11:03:00Z",
-      "companies": 28,
-      "of": 28,
-      "asof": "2026-12-14"
+      "ok": false,
+      "at": "2026-12-16T02:25:53Z",
+      "error": "no company pages could be read"
     },
     "treasury": {
       "ok": true,
-      "at": "2026-12-15T11:04:30Z",
+      "at": "2026-12-16T02:27:21Z",
       "asof": "2026-12-10",
       "bill_auctions": 26,
       "bond_auctions": 36
     },
     "fx": {
       "ok": true,
-      "at": "2026-12-15T11:04:32Z",
-      "asof": "2026-12-15",
+      "at": "2026-12-16T02:27:24Z",
+      "asof": "2026-12-16",
       "currencies": 43
     }
   },
   "warnings": [
-    "DSE model failed: max() iterable argument is empty",
+    "DSE market watch: GET https://www.dse.co.tz/en/all-equities failed after 3 tries: <urlopen error [Errno -3] Temporary failure in name resolution>",
     "classic calculator: could not update period note",
     "classic calculator: could not update data note DSE"
   ],
-  "updated": "2026-12-15T11:04:32Z"
+  "updated": "2026-12-16T02:27:24Z"
 }
