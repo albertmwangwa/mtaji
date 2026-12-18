@@ -681,10 +681,10 @@ table.cmp td:first-child{white-space:normal;min-width:150px;font-family:var(--f-
   <!-- ============ DSE SHARES ============ -->
   <section id="p-eq" role="tabpanel" aria-labelledby="tab-eq" hidden>
     <div class="kpis" style="margin-bottom:16px">
-      <div class="kpi lead"><div class="k">All Share Index (DSEI)</div><div class="v">4,437.21</div><div class="s">+0.00% on the day · +67.1% since 16 Dec 2025</div></div>
-      <div class="kpi"><div class="k">Tanzania Share Index (TSI)</div><div class="v">9,928.72</div><div class="s">−0.53% · 22 domestic shares</div></div>
-      <div class="kpi"><div class="k">Market value</div><div class="v">TZS 38.70T</div><div class="s">48 listed companies</div></div>
-      <div class="kpi"><div class="k">Latest close</div><div class="v">17 Dec 2026</div><div class="s">DSEI 5.5% below its 15 Sep high</div></div>
+      <div class="kpi lead"><div class="k">All Share Index (DSEI)</div><div class="v">4,459.04</div><div class="s">+0.49% on the day · +66.9% since 17 Dec 2025</div></div>
+      <div class="kpi"><div class="k">Tanzania Share Index (TSI)</div><div class="v">9,954.40</div><div class="s">+0.26% · 22 domestic shares</div></div>
+      <div class="kpi"><div class="k">Market value</div><div class="v">TZS 38.89T</div><div class="s">48 listed companies</div></div>
+      <div class="kpi"><div class="k">Latest close</div><div class="v">18 Dec 2026</div><div class="s">DSEI 5.0% below its 15 Sep high</div></div>
     </div>
     <div class="calc">
       <form class="inputs" onsubmit="return false">
@@ -783,7 +783,7 @@ table.cmp td:first-child{white-space:normal;min-width:150px;font-family:var(--f-
             <input type="radio" name="e-sort" id="e-sort-a" value="a"><label for="e-sort-a">A–Z</label>
           </div>
           <div class="tbl"><table id="e-list" class="cmp"></table></div>
-          <p class="hint" style="margin-top:8px">Closing prices for 17 Dec 2026 from the DSE. 1W compares with the 10 Dec close; 1M is the change over the last 20 trading sessions. Dividend yield is the latest declared dividend (DSE dividend records, 2025 or 2026) divided by today's price, before the 5% withholding tax; for other shares, enter the latest dividend in the calculator yourself. Cross-listed shares (<span class="chip">X</span>) are Kenyan companies that also trade on the DSE. Select a share to load it into the calculator.</p>
+          <p class="hint" style="margin-top:8px">Closing prices for 18 Dec 2026 from the DSE. 1W compares with the 11 Dec close; 1M is the change over the last 20 trading sessions. Dividend yield is the latest declared dividend (DSE dividend records, 2025 or 2026) divided by today's price, before the 5% withholding tax; for other shares, enter the latest dividend in the calculator yourself. Cross-listed shares (<span class="chip">X</span>) are Kenyan companies that also trade on the DSE. Select a share to load it into the calculator.</p>
         </div>
         <p class="note" id="e-fee-note">Trading costs follow the DSE fee schedule: brokerage of 1.7% on the first TZS 10M of a trade, 1.5% on the next 40M and 0.8% above 50M, plus 18% VAT, then DSE 0.14%, CMSA 0.14%, Fidelity Fund 0.02% and CDS 0.06% (plus VAT). That is about 2.38% for a trade under TZS 10M, charged on both buying and selling. Brokers can charge less on large trades. Dividends from DSE-listed companies carry 5% withholding tax. Price growth is an assumption you set: DSE shares can fall as well as rise, and some counters trade rarely, so selling at the price shown is not guaranteed. Dividends are assumed to be paid once a year at year end.</p>
       </div>
@@ -1020,7 +1020,7 @@ const FUNDS = {
   imaan:   {name:'Imaan Fund',                mgr:'iTrust Finance', cat:'bal', type:'Balanced fund.', nav:152.2906, aum:19057511176,  y1:11.42, m1:-0.57,  m3:0.91, fee:1.60, min:100000,   liq:'T+3', date:'2026-12-11'},
   igrowth: {name:'iGrowth Fund',              mgr:'iTrust Finance', cat:'bal', type:'Balanced growth fund with a large share allocation. High risk: the last 12 months were exceptional.', nav:257.1675, aum:303245384356, y1:84.54, m1:5.71, m3:-1.24, fee:1.60, min:100000, liq:'T+3', date:'2026-12-11'},
   idollar: {name:'iDollar Fund',              mgr:'iTrust Finance', cat:'mm',  cur:'USD', type:'US dollar money market fund.', nav:107.2683, aum:41098265, y1:5.31, m1:0.41, m3:1.27, fee:1.00, min:1000, liq:'T+5', date:'2026-12-11'},
-  ieaclc:  {name:'iTrust EAC Large Cap ETF (IEACLC)', mgr:'iTrust Finance', cat:'eq', type:'ETF of large East African listed shares, traded on the DSE. Issued at TZS 1,000 (IPO closed 19 Dec 2025). NAV 1,405.52 on 11 Dec 2026; the DSE price was TZS 1,350 on 17 Dec, a 4% discount. Return shown is NAV since launch.', nav:1405.5229, aum:180460467929, y1:null, m1:-0.03, m3:-3.13, inc:{from:'2025-12-19', p0:1000}, fee:0.80, min:100000, liq:'DSE', date:'2026-12-11'},
+  ieaclc:  {name:'iTrust EAC Large Cap ETF (IEACLC)', mgr:'iTrust Finance', cat:'eq', type:'ETF of large East African listed shares, traded on the DSE. Issued at TZS 1,000 (IPO closed 19 Dec 2025). NAV 1,405.52 on 11 Dec 2026; the DSE price was TZS 1,350 on 18 Dec, a 4% discount. Return shown is NAV since launch.', nav:1405.5229, aum:180460467929, y1:null, m1:-0.03, m3:-3.13, inc:{from:'2025-12-19', p0:1000}, fee:0.80, min:100000, liq:'DSE', date:'2026-12-11'},
   mwekeza: {name:'M-Wekeza (Vodacom M-Pesa)', mgr:'Sanlam Investments East Africa', cat:'mm', type:'Invest from TZS 10,000 inside M-Pesa, managed by Sanlam. No separate NAV is published: the rate shown is the SanlamAllianz Pesa money market yield, used as a stand-in. Launch marketing said up to 13%.', nav:1.0000, aum:null, y1:10.70, yld:true, proxy:true, m1:null, m3:null, fee:null, min:10000, liq:'Instant', date:'2026-12-13'},
   inuka:   {name:'Inuka Fund',                mgr:'Orbit Securities', cat:'mm', type:'Money market fund. Low risk.', nav:137.7977, aum:89695253379, y1:16.14, m1:1.71,  m3:3.74, fee:2.00, min:10000,    liq:'T+3', date:'2026-12-14'},
   inukadz: {name:'Inuka Dozen Fund',          mgr:'Orbit Securities', cat:'eq', type:'Equity index fund tracking 12 DSE shares. High risk.', nav:131.2807, aum:11213675409, y1:null, m1:6.61, m3:-2.12, fee:2.00, min:10000, liq:'T+3', date:'2026-12-11'},
@@ -2027,40 +2027,40 @@ function calcFV(){
    t = turnover on 13 Nov (TZS). sec: BI banks/finance, IA industrial, CS commercial services. x = cross-listed.
    dps = latest declared dividend per share (gross), only where confirmed in a DSE or company notice. */
 const STOCKS = {
-  AFRIPRISE:{n:'Afriprise Investment', sec:'BI', p:705,   w1:685,   m1:0.00,  t:11.41e6, dps:18, dn:'TZS 18.00 declared Oct 2025, paid 20 Nov 2025 (DSE).', dh:[['2025',18]]},
-  CRDB:     {n:'CRDB Bank',            sec:'BI', p:2720,  w1:2740,  m1:0.00,  t:607.42e6, dps:90,    dn:'TZS 90.00 for FY2025, paid 1 Jun 2026 (DSE dividend record).', dh:[['2026',90],['2025',65],['2023',45]]},
-  DCB:      {n:'DCB Commercial Bank',  sec:'BI', p:390,   w1:455,   m1:0.00,  t:3.35e6},
-  DSE:      {n:'Dar es Salaam Stock Exchange', sec:'BI', p:6450, w1:6320, m1:0.00, t:3.31e6, dps:69, dn:'Ordinary dividend TZS 69.00 for 2025. In 2026 it also paid a one-off special dividend of TZS 77.21 (total 146.21), left out here.', dh:[['2026',146.21],['2023',116]]},
-  EABL:     {n:'East African Breweries', sec:'IA', x:true, p:5820, w1:5710, m1:0.00, t:0},
+  AFRIPRISE:{n:'Afriprise Investment', sec:'BI', p:705,   w1:690,   m1:0.00,  t:20.51e6, dps:18, dn:'TZS 18.00 declared Oct 2025, paid 20 Nov 2025 (DSE).', dh:[['2025',18]]},
+  CRDB:     {n:'CRDB Bank',            sec:'BI', p:2740,  w1:2740,  m1:0.00,  t:856.65e6, dps:90,    dn:'TZS 90.00 for FY2025, paid 1 Jun 2026 (DSE dividend record).', dh:[['2026',90],['2025',65],['2023',45]]},
+  DCB:      {n:'DCB Commercial Bank',  sec:'BI', p:435,   w1:465,   m1:0.00,  t:9.02e6},
+  DSE:      {n:'Dar es Salaam Stock Exchange', sec:'BI', p:6660, w1:6320, m1:0.00, t:4.96e6, dps:69, dn:'Ordinary dividend TZS 69.00 for 2025. In 2026 it also paid a one-off special dividend of TZS 77.21 (total 146.21), left out here.', dh:[['2026',146.21],['2023',116]]},
+  EABL:     {n:'East African Breweries', sec:'IA', x:true, p:5940, w1:5710, m1:0.00, t:0},
   JATU:     {n:'Jatu',                 sec:'IA', p:150,   w1:150,   m1:0.00, t:0},
   JHL:      {n:'Jubilee Holdings',     sec:'BI', x:true, p:8700, w1:8700, m1:0.00,     t:0},
-  KA:       {n:'Kenya Airways',        sec:'CS', x:true, p:100,  w1:100,  m1:0.00, t:0},
-  KCB:      {n:'KCB Group',            sec:'BI', x:true, p:1960, w1:1950, m1:0.00, t:12.99e6},
-  MBP:      {n:'Maendeleo Bank',       sec:'BI', p:2150,  w1:2310,  m1:0.00,  t:4.36e6},
-  MCB:      {n:'Mwalimu Commercial Bank', sec:'BI', p:360, w1:360,  m1:0.00, t:13.47e6},
-  MKCB:     {n:'Mkombozi Commercial Bank', sec:'BI', p:3530, w1:3580, m1:0.00, t:0.07e6, dps:92.40, dn:'TZS 92.40 declared May 2025, paid 15 Aug 2025 (DSE). No 2026 dividend on record yet.', dh:[['2025',92.40]]},
-  MUCOBA:   {n:'Mucoba Bank',          sec:'BI', p:380,   w1:385,   m1:0.00,  t:2.08e6},
-  NICO:     {n:'NICOL',                sec:'BI', p:3410,  w1:3500,  m1:0.00,  t:38.19e6, dps:70, dn:'TZS 70.00 declared Sep 2025, paid 30 Nov 2025 (DSE).', dh:[['2025',70]]},
-  NMB:      {n:'NMB Bank',             sec:'BI', p:1890,  w1:1990,  m1:0.00, t:282.01e6, dps:66.30, dn:'TZS 663 for FY2025 (paid 25 Jun 2026) before the 1-for-10 share split of 24 Aug 2026, so TZS 66.30 per current share. FY2025 earnings were TZS 151.9 per current share (price/earnings about 11).', dh:[['2026',66.30]]},
-  NMG:      {n:'Nation Media Group',   sec:'CS', x:true, p:285,  w1:270,  m1:0.00, t:0},
-  PAL:      {n:'Precision Air',        sec:'CS', p:265,   w1:285,   m1:0.00, t:0.77e6},
+  KA:       {n:'Kenya Airways',        sec:'CS', x:true, p:105,  w1:100,  m1:0.00, t:0},
+  KCB:      {n:'KCB Group',            sec:'BI', x:true, p:1960, w1:1950, m1:0.00, t:25.45e6},
+  MBP:      {n:'Maendeleo Bank',       sec:'BI', p:2150,  w1:2480,  m1:0.00,  t:6.79e6},
+  MCB:      {n:'Mwalimu Commercial Bank', sec:'BI', p:345, w1:370,  m1:0.00, t:7.97e6},
+  MKCB:     {n:'Mkombozi Commercial Bank', sec:'BI', p:3590, w1:3650, m1:0.00, t:1.70e6, dps:92.40, dn:'TZS 92.40 declared May 2025, paid 15 Aug 2025 (DSE). No 2026 dividend on record yet.', dh:[['2025',92.40]]},
+  MUCOBA:   {n:'Mucoba Bank',          sec:'BI', p:360,   w1:385,   m1:0.00,  t:1.41e6},
+  NICO:     {n:'NICOL',                sec:'BI', p:3350,  w1:3200,  m1:0.00,  t:57.31e6, dps:70, dn:'TZS 70.00 declared Sep 2025, paid 30 Nov 2025 (DSE).', dh:[['2025',70]]},
+  NMB:      {n:'NMB Bank',             sec:'BI', p:1890,  w1:1980,  m1:0.00, t:4227.64e6, dps:66.30, dn:'TZS 663 for FY2025 (paid 25 Jun 2026) before the 1-for-10 share split of 24 Aug 2026, so TZS 66.30 per current share. FY2025 earnings were TZS 151.9 per current share (price/earnings about 11).', dh:[['2026',66.30]]},
+  NMG:      {n:'Nation Media Group',   sec:'CS', x:true, p:270,  w1:275,  m1:0.00, t:0},
+  PAL:      {n:'Precision Air',        sec:'CS', p:260,   w1:315,   m1:0.00, t:4.69e6},
   SWALA:    {n:'Swala Oil & Gas',      sec:'CS', p:450,   w1:450,   m1:0.00,      t:0},
-  SWIS:     {n:'Swissport Tanzania',   sec:'CS', p:2550,  w1:2390,  m1:0.00,   t:1.47e6, dps:70.72, dn:'TZS 70.72 declared Apr 2025, paid 2 Jul 2025 (DSE). No 2026 dividend on record yet.', dh:[['2025',70.72]]},
-  TBL:      {n:'Tanzania Breweries',   sec:'IA', p:10040,  w1:9970,  m1:0.00,   t:7.51e6, dps:529, dn:'TZS 529 for FY2025, paid 27 May 2026; the year before it paid TZS 818 (DSE dividend record).', dh:[['2026',529],['2025',818]]},
-  TCC:      {n:'Tanzania Cigarette',   sec:'IA', p:14450, w1:14120, m1:0.00,   t:5.13e6},
-  TCCL:     {n:'Tanga Cement',         sec:'IA', p:4360,  w1:4500,  m1:0.00,   t:2.66e6},
-  TOL:      {n:'TOL Gases',            sec:'IA', p:1280,  w1:1330,  m1:0.00, t:11.59e6},
-  TPCC:     {n:'Twiga Cement',         sec:'IA', p:5300,  w1:5300,  m1:0.00,  t:16.11e6, dps:600, dn:'TZS 600.00 declared May 2025, paid 30 Jun 2025 (DSE). No 2026 dividend on record yet.', dh:[['2025',600]]},
-  TTP:      {n:'Tanzania Tea Packers', sec:'IA', p:350,   w1:350,   m1:0.00, t:0.14e6},
+  SWIS:     {n:'Swissport Tanzania',   sec:'CS', p:2550,  w1:2390,  m1:0.00,   t:0.25e6, dps:70.72, dn:'TZS 70.72 declared Apr 2025, paid 2 Jul 2025 (DSE). No 2026 dividend on record yet.', dh:[['2025',70.72]]},
+  TBL:      {n:'Tanzania Breweries',   sec:'IA', p:10030,  w1:10000,  m1:0.00,   t:30.78e6, dps:529, dn:'TZS 529 for FY2025, paid 27 May 2026; the year before it paid TZS 818 (DSE dividend record).', dh:[['2026',529],['2025',818]]},
+  TCC:      {n:'Tanzania Cigarette',   sec:'IA', p:14460, w1:14130, m1:0.00,   t:10.70e6},
+  TCCL:     {n:'Tanga Cement',         sec:'IA', p:4360,  w1:4490,  m1:0.00,   t:15.98e6},
+  TOL:      {n:'TOL Gases',            sec:'IA', p:1280,  w1:1340,  m1:0.00, t:2.10e6},
+  TPCC:     {n:'Twiga Cement',         sec:'IA', p:5250,  w1:5260,  m1:0.00,  t:3.98e6, dps:600, dn:'TZS 600.00 declared May 2025, paid 30 Jun 2025 (DSE). No 2026 dividend on record yet.', dh:[['2025',600]]},
+  TTP:      {n:'Tanzania Tea Packers', sec:'IA', p:350,   w1:350,   m1:0.00, t:0.42e6},
   USL:      {n:'Uchumi Supermarket',   sec:'CS', x:true, p:25,   w1:25,   m1:0.00, t:0},
-  VODA:     {n:'Vodacom Tanzania',     sec:'CS', p:1410,  w1:1510,  m1:0.00,   t:40.96e6, dps:23.91, dn:'TZS 23.91 final dividend for FY2026 (year to March), paid 15 Oct 2026 (DSE notice).', dh:[['2026',23.91],['2025',20.20],['2024',11.93],['2023',9.95]]},
+  VODA:     {n:'Vodacom Tanzania',     sec:'CS', p:1420,  w1:1500,  m1:0.00,   t:127.07e6, dps:23.91, dn:'TZS 23.91 final dividend for FY2026 (year to March), paid 15 Oct 2026 (DSE notice).', dh:[['2026',23.91],['2025',20.20],['2024',11.93],['2023',9.95]]},
   YETU:     {n:'Yetu Microfinance',    sec:'BI', p:510,   w1:510,   m1:0.00,      t:0}
 };
-/* Month-end DSE closes, Dec 2026 – 17 Dec 2026, from the DSE trading history (dse.co.tz). NMB divided by 10 before its 24 Aug 2026 split.
+/* Month-end DSE closes, Dec 2026 – 18 Dec 2026, from the DSE trading history (dse.co.tz). NMB divided by 10 before its 24 Aug 2026 split.
    liq: trading days in the last 12 months (of 248) and average daily turnover (TZS). */
 const DSE_M0 = '2026-12';
-const DSE_PX = {"AFRIPRISE":[705.0],"CRDB":[2720.0],"DCB":[390.0],"DSE":[6450.0],"EABL":[5820.0],"JATU":[150.0],"JHL":[8700.0],"KA":[100.0],"KCB":[1960.0],"MBP":[2150.0],"MCB":[360.0],"MKCB":[3530.0],"MUCOBA":[380.0],"NICO":[3410.0],"NMB":[1890.0],"NMG":[285.0],"PAL":[265.0],"SWALA":[450.0],"SWIS":[2550.0],"TBL":[10040.0],"TCC":[14450.0],"TCCL":[4360.0],"TOL":[1280.0],"TPCC":[5300.0],"TTP":[350.0],"USL":[25.0],"VODA":[1410.0],"YETU":[510.0]};
-const DSE_LIQ = {"AFRIPRISE":[10,22308396],"CRDB":[10,1224268584],"DCB":[10,14013962],"DSE":[10,19407580],"EABL":[0,0],"JATU":[2,18565],"JHL":[1,15272850],"KA":[0,0],"KCB":[10,44705298],"MBP":[10,19745819],"MCB":[10,12537166],"MKCB":[10,7087582],"MUCOBA":[10,807660],"NICO":[10,38468120],"NMB":[10,1946227202],"NMG":[0,0],"PAL":[10,1898320],"SWALA":[0,0],"SWIS":[10,5055237],"TBL":[10,18349454],"TCC":[10,13718090],"TCCL":[10,62942976],"TOL":[10,11067335],"TPCC":[10,527462193],"TTP":[10,356173],"USL":[0,0],"VODA":[10,76894276],"YETU":[0,0]};
+const DSE_PX = {"AFRIPRISE":[705.0],"CRDB":[2740.0],"DCB":[435.0],"DSE":[6660.0],"EABL":[5940.0],"JATU":[150.0],"JHL":[8700.0],"KA":[105.0],"KCB":[1960.0],"MBP":[2150.0],"MCB":[345.0],"MKCB":[3590.0],"MUCOBA":[360.0],"NICO":[3350.0],"NMB":[1890.0],"NMG":[270.0],"PAL":[260.0],"SWALA":[450.0],"SWIS":[2550.0],"TBL":[10030.0],"TCC":[14460.0],"TCCL":[4360.0],"TOL":[1280.0],"TPCC":[5250.0],"TTP":[350.0],"USL":[25.0],"VODA":[1420.0],"YETU":[510.0]};
+const DSE_LIQ = {"AFRIPRISE":[10,23384762],"CRDB":[10,1102750254],"DCB":[10,14508121],"DSE":[10,17645695],"EABL":[0,0],"JATU":[1,160],"JHL":[1,15272850],"KA":[0,0],"KCB":[10,40068377],"MBP":[10,19705699],"MCB":[10,12071264],"MKCB":[10,5713132],"MUCOBA":[10,878573],"NICO":[10,42644916],"NMB":[10,2308453426],"NMG":[0,0],"PAL":[10,2235208],"SWALA":[0,0],"SWIS":[10,4887631],"TBL":[10,20593662],"TCC":[10,14140855],"TCCL":[10,62896196],"TOL":[10,8771722],"TPCC":[10,23858583],"TTP":[10,366390],"USL":[0,0],"VODA":[10,76645154],"YETU":[0,0]};
 const SEC = {BI:'Banks & finance', IA:'Industrial', CS:'Services'};
 /* DSE trading costs on a trade of value v: tiered brokerage + 18% VAT, DSE 0.14%, CMSA 0.14%, Fidelity 0.02%, CDS 0.06% + VAT. */
 function dseFee(v){
@@ -2121,7 +2121,7 @@ function fcChart(t, p0, path, vol){
   const c = palette(), px = DSE_PX[t] || [], y0 = 2026, m0 = 11;   // Dec 2026 = month index 11
   const ms = i => new Date(y0, m0 + i, 28).getTime();
   const hist = px.map((v, i) => v > 0 ? {x:ms(i), y:v} : null).filter(Boolean);
-  const now = new Date(2026, 11, 17).getTime(), yr = 365.25*864e5;
+  const now = new Date(2026, 11, 18).getTime(), yr = 365.25*864e5;
   const mid = [{x:now, y:p0}], lo = [{x:now, y:p0}], hi = [{x:now, y:p0}];
   let pr = p0;
   path.forEach((g, i) => { pr *= 1 + g; const tt = i + 1, z = 1.2816*vol*Math.sqrt(tt);
@@ -2149,7 +2149,7 @@ function calcEq(){
   const amt = money('e-amt'), p0 = Math.max(1, num('e-price')), years = Math.max(1, Math.min(30, Math.round(num('e-years'))));
   const g = num('e-growth')/100, dps0 = Math.max(0, num('e-dps')), dg = num('e-dgrow')/100, WHT = 0.05;
   const gpath = eGrowthPath(k, years), h = histStats(k), liq = DSE_LIQ[k] || [0, 0];
-  $('e-stock-note').textContent = SEC[st.sec] + (st.x ? ' · cross-listed Kenyan company' : ' · domestic listing') + ' · last close TZS ' + fmt(st.p) + ' on 17 Dec 2026' + (st.t ? '' : ' · no trade that day');
+  $('e-stock-note').textContent = SEC[st.sec] + (st.x ? ' · cross-listed Kenyan company' : ' · domestic listing') + ' · last close TZS ' + fmt(st.p) + ' on 18 Dec 2026' + (st.t ? '' : ' · no trade that day');
   $('e-dps-note').innerHTML = st.dps != null ? st.dn + (st.dh && st.dh.length > 1 ? ' History: ' + st.dh.map(d => d[0] + ' TZS ' + d[1]).join(' · ') + '.' : '') : 'No confirmed dividend on file for ' + k + '. Enter its latest dividend per share from the company\'s notice, or leave 0.';
   let n = sharesFor(amt, p0, fees);
   const buyVal = n*p0, buyFee = fees ? dseFee(buyVal) : 0, spent = buyVal + buyFee;
